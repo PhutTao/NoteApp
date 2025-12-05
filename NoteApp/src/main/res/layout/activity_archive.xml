@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:orientation="vertical"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <!-- Toolbar dùng chung -->
+    <include
+        android:id="@+id/toolbar"
+        layout="@layout/simple_toolbar" />
+
+    <!-- Text khi chưa có ghi chú lưu trữ -->
+    <TextView
+        android:id="@+id/tvEmptyArchive"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:padding="16dp"
+        android:text="Hiện chưa có ghi chú nào trong lưu trữ."
+        android:visibility="gone" />
+
+    <!-- Danh sách ghi chú đã lưu trữ -->
+    <androidx.recyclerview.widget.RecyclerView
+        android:id="@+id/rcvArchiveNotes"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1" />
+
+</LinearLayout>

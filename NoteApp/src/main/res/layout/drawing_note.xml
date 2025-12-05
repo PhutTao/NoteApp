@@ -1,0 +1,94 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@android:color/white">
+
+    <!-- Thanh trên cùng: nút back + menu (undo/redo/more sẽ làm bằng menu sau) -->
+    <com.google.android.material.appbar.MaterialToolbar
+        android:id="@+id/topBar"
+        android:layout_width="match_parent"
+        android:layout_height="?attr/actionBarSize"
+        android:background="@android:color/white"
+        android:elevation="4dp"
+        app:navigationIcon="@drawable/baseline_keyboard_backspace_24"
+        app:title="" />
+
+    <!-- Vùng vẽ -->
+    <com.example.noteapp.GUI.CustomView.DrawingView
+        android:id="@+id/drawView"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:layout_below="@id/topBar"
+        android:layout_above="@+id/bottomBar" />
+
+    <!-- Thanh công cụ dưới cùng -->
+    <LinearLayout
+        android:id="@+id/bottomBar"
+        android:layout_width="match_parent"
+        android:layout_height="56dp"
+        android:layout_alignParentBottom="true"
+        android:orientation="horizontal"
+        android:gravity="center"
+        android:background="@android:color/white"
+        android:paddingHorizontal="12dp">
+
+        <!-- Nét nhỏ -->
+        <ImageButton
+            android:id="@+id/btnSmall"
+            android:layout_width="0dp"
+            android:layout_height="40dp"
+            android:layout_weight="1"
+            android:background="@android:color/transparent"
+            android:padding="8dp"
+            android:src="@drawable/small_pen"
+            android:contentDescription="Nét nhỏ" />
+
+        <!-- Nét to -->
+        <ImageButton
+            android:id="@+id/btnBig"
+            android:layout_width="0dp"
+            android:layout_height="40dp"
+            android:layout_weight="1"
+            android:background="@android:color/transparent"
+            android:padding="8dp"
+            android:src="@drawable/big_pen"
+            android:contentDescription="Nét to" />
+
+        <!-- Chọn màu -->
+        <ImageButton
+            android:id="@+id/btnColor"
+            android:layout_width="0dp"
+            android:layout_height="40dp"
+            android:layout_weight="1"
+            android:background="@android:color/transparent"
+            android:padding="8dp"
+            android:src="@drawable/color_more"
+            android:contentDescription="Màu" />
+
+        <!-- Undo -->
+        <ImageButton
+            android:id="@+id/btnUndo"
+            android:layout_width="0dp"
+            android:layout_height="40dp"
+            android:layout_weight="1"
+            android:background="@android:color/transparent"
+            android:padding="8dp"
+            android:src="@drawable/undo"
+            android:contentDescription="Hoàn tác" />
+
+        <!-- Lưu -->
+        <ImageButton
+            android:id="@+id/btnSave"
+            android:layout_width="0dp"
+            android:layout_height="40dp"
+            android:layout_weight="1"
+            android:background="@android:color/transparent"
+            android:padding="8dp"
+            android:src="@drawable/save"
+            android:contentDescription="Lưu"
+            android:tint="@color/darker_gray"/>
+    </LinearLayout>
+
+</RelativeLayout>

@@ -1,0 +1,159 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <LinearLayout
+        android:orientation="vertical"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content">
+
+        <!-- Toolbar dùng chung -->
+        <include
+            android:id="@+id/toolbar"
+            layout="@layout/simple_toolbar" />
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="16dp">
+
+            <!-- TIÊU ĐỀ CHÍNH -->
+            <TextView
+                android:id="@+id/tvHelpTitle"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Hướng dẫn sử dụng NoteApp"
+                android:textSize="20sp"
+                android:textStyle="bold"
+                android:paddingBottom="16dp" />
+
+            <!-- 1. MÀN HÌNH CHÍNH -->
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="1. Màn hình chính"
+                android:textStyle="bold"
+                android:paddingBottom="4dp" />
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:paddingBottom="12dp"
+                android:text="- Danh sách hiển thị toàn bộ ghi chú chưa bị xóa và chưa đưa vào Lưu trữ.\n- Thanh tìm kiếm dùng để lọc ghi chú theo tiêu đề.\n- Nút + ở góc dưới bên phải dùng để tạo ghi chú mới." />
+
+            <!-- 2. TẠO & SỬA GHI CHÚ -->
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="2. Tạo và chỉnh sửa ghi chú"
+                android:textStyle="bold"
+                android:paddingBottom="4dp" />
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:paddingBottom="12dp"
+                android:text="- Nhấn nút + để mở màn hình Thêm ghi chú.\n- Nhập Tiêu đề và Nội dung cho ghi chú.\n- Nút lưu (biểu tượng đĩa mềm) dùng để lưu lại thay đổi.\n- Khi mở một ghi chú từ danh sách, bạn có thể sửa nội dung rồi nhấn lưu để cập nhật." />
+
+            <!-- 3. THANH CÔNG CỤ TRONG GHI CHÚ -->
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="3. Thanh công cụ trong ghi chú"
+                android:textStyle="bold"
+                android:paddingBottom="4dp" />
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:paddingBottom="12dp"
+                android:text="- Nút dấu cộng: mở menu để thêm ảnh, vẽ tay, ghi âm chuyển thành văn bản (tùy chức năng bạn đã bật).\n- Nút chuông: đặt thời gian nhắc nhở cho ghi chú. Đến giờ, hệ thống sẽ gửi thông báo.\n- Nút ba chấm: mở menu mở rộng (xóa, tạo bản sao, chia sẻ...)." />
+
+            <!-- 4. LƯU TRỮ -->
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="4. Mục Lưu trữ"
+                android:textStyle="bold"
+                android:paddingBottom="4dp" />
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:paddingBottom="12dp"
+                android:text="- Dùng để ẩn tạm thời những ghi chú ít sử dụng khỏi danh sách chính.\n- Khi đang mở một ghi chú, dùng nút Lưu trữ để chuyển ghi chú đó vào mục Lưu trữ.\n- Vào menu bên trái → Lưu trữ để xem các ghi chú đã lưu trữ." />
+
+            <!-- 5. THÙNG RÁC -->
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="5. Thùng rác"
+                android:textStyle="bold"
+                android:paddingBottom="4dp" />
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:paddingBottom="12dp"
+                android:text="- Nhấn giữ vào một ghi chú trong danh sách chính để xóa. Ghi chú sẽ được chuyển vào Thùng rác (không xóa ngay).\n- Vào menu bên trái → Thùng rác để xem các ghi chú đã xóa.\n- Tại Thùng rác, bạn có thể xóa vĩnh viễn ghi chú nếu không còn cần nữa." />
+
+            <!-- 6. LỜI NHẮC -->
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="6. Lời nhắc"
+                android:textStyle="bold"
+                android:paddingBottom="4dp" />
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:paddingBottom="12dp"
+                android:text="- Trong màn hình ghi chú, nhấn nút chuông để chọn ngày giờ nhắc nhở.\n- Thời gian đã chọn sẽ hiển thị ngay dưới tiêu đề.\n- Khi đến giờ, máy sẽ gửi thông báo nội dung ghi chú." />
+
+            <!-- 7. VẼ TAY, ẢNH, GIỌNG NÓI (TÙY CÓ) -->
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="7. Thêm ảnh, vẽ tay, ghi âm"
+                android:textStyle="bold"
+                android:paddingBottom="4dp" />
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:paddingBottom="12dp"
+                android:text="- Từ thanh công cụ phía dưới ghi chú, chọn:\n  • Ảnh: chụp mới hoặc chọn từ thư viện rồi gắn vào ghi chú.\n  • Vẽ tay: mở màn hình vẽ, sau khi lưu sẽ chèn hình vẽ vào ghi chú.\n  • Ghi âm → chuyển text: ghi lại giọng nói và tự động chuyển thành văn bản để đưa vào nội dung ghi chú." />
+
+            <!-- 8. MENU BÊN TRÁI -->
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="8. Menu bên trái"
+                android:textStyle="bold"
+                android:paddingBottom="4dp" />
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:paddingBottom="12dp"
+                android:text="- Kéo từ mép trái màn hình hoặc nhấn icon menu để mở.\n- Các mục chính:\n  • Lưu ý: danh sách ghi chú.\n  • Lời nhắc: các ghi chú có đặt nhắc nhở.\n  • Tạo nhãn mới / Quản lý nhãn: quản lý nhóm ghi chú theo nhãn.\n  • Lưu trữ: ghi chú đã lưu trữ.\n  • Thùng rác: ghi chú đã xóa.\n  • Cài đặt, Phản hồi về ứng dụng, Trợ giúp." />
+
+            <!-- 9. MẸO SỬ DỤNG -->
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="9. Mẹo sử dụng nhanh"
+                android:textStyle="bold"
+                android:paddingBottom="4dp" />
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:paddingBottom="4dp"
+                android:text="- Thường xuyên dùng chức năng Lưu trữ để danh sách chính gọn gàng hơn.\n- Dùng ô tìm kiếm ở màn hình chính để tìm nhanh ghi chú theo tiêu đề.\n- Nên đặt Lời nhắc cho các ghi chú quan trọng để tránh quên." />
+        </LinearLayout>
+    </LinearLayout>
+</ScrollView>

@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <!-- NHÓM CHÍNH -->
+    <group android:checkableBehavior="single">
+        <item
+            android:id="@+id/nav_notes"
+            android:icon="@drawable/outline_note_alert_24"
+            android:title="Lưu ý" />
+
+        <item
+            android:id="@+id/nav_reminders"
+            android:icon="@drawable/ic_noti"
+            android:title="Lời nhắc" />
+    </group>
+
+    <!-- NHÃN -->
+    <item android:title="Nhãn">
+        <menu>
+            <!-- Tạo nhãn mới -->
+            <item
+                android:id="@+id/nav_create_label"
+                android:icon="@drawable/outline_add_24_taomoi"
+                android:title="Tạo nhãn mới" />
+
+            <!-- Quản lý / danh sách nhãn -->
+            <item
+                android:id="@+id/nav_manage_labels"
+                android:icon="@drawable/outline_add_24_taomoi"
+            android:title="Quản lý nhãn" />
+        </menu>
+    </item>
+
+    <!-- KHÁC -->
+    <item android:title="Khác">
+        <menu>
+            <item
+                android:id="@+id/nav_archive"
+                android:icon="@drawable/baseline_event_note_24"
+                android:title="Lưu trữ" />
+
+            <item
+                android:id="@+id/nav_trash"
+                android:icon="@mipmap/ic_trash_can"
+                android:title="Thùng rác" />
+
+            <item
+                android:id="@+id/nav_settings"
+                android:icon="@mipmap/ic_setting"
+                android:title="Cài đặt" />
+
+            <!-- Phản hồi về ứng dụng -->
+            <item
+                android:id="@+id/nav_feedback"
+                android:icon="@drawable/outline_person_text_24_phanhoi"
+            android:title="Phản hồi về ứng dụng" />
+
+            <item
+                android:id="@+id/nav_help"
+                android:icon="@drawable/outline_error_help_24"
+                android:title="Trợ giúp" />
+            <item
+                android:id="@+id/nav_admin"
+                android:icon="@drawable/outline_account_circle_24"
+                android:title="Quản trị" />
+
+        </menu>
+    </item>
+
+</menu>
